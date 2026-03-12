@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Out of Bounds Logistics</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#111;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+background:#333;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.section{
+padding:50px;
+max-width:1000px;
+margin:auto;
+}
+
+.hero{
+background:#0c3d6b;
+color:white;
+padding:80px 20px;
+text-align:center;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:8px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Out of Bounds Logistics</h1>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#credentials">Credentials</a>
+<a href="#testimonials">Testimonials</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+<h2>Fast, Secure Courier Delivery Across Central Florida</h2>
+<p>On-time medical, final-mile, and expedited shipments handled with care.</p>
+</div>
+
+<div class="section" id="about">
+<h2>About</h2>
+<p>
+Out of Bounds Logistics is a professional courier and delivery service serving businesses across Central Florida.
+We provide fast, secure, and dependable transportation for time-sensitive shipments including medical courier
+runs, final-mile delivery, and expedited logistics.
+</p>
+</div>
+
+<div class="section" id="services">
+<h2>Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Medical Courier</h3>
+<p>Secure transport for medical items with careful chain-of-custody handling.</p>
+</div>
+
+<div class="card">
+<h3>Final Mile Delivery</h3>
+<p>Reliable last-mile delivery for businesses and customers.</p>
+</div>
+
+<div class="card">
+<h3>Expedited Delivery</h3>
+<p>Direct pickup and urgent delivery for time-critical shipments.</p>
+</div>
+
+</div>
+</div>
+
+<div class="section" id="credentials">
+<h2>Credentials</h2>
+
+<ul>
+<li>TSA / TWIC Certified</li>
+<li>HIPAA / BBP Certified</li>
+<li>Licensed & Insured</li>
+</ul>
+
+</div>
+
+<div class="section" id="testimonials">
+
+<h2>Testimonials</h2>
+
+<p><b>Danielle R.</b> – Clinic Operations Manager</p>
+<p>"Consistently punctual and professional for our medical deliveries."</p>
+
+<p><b>Marcus T.</b> – Warehouse Supervisor</p>
+<p>"Their final-mile delivery improved our local shipping reliability."</p>
+
+<p><b>Evelyn S.</b> – Construction Project Coordinator</p>
+<p>"Fast response and dependable service when we need urgent parts runs."</p>
+
+</div>
+
+<div class="section" id="contact">
+
+<h2>Contact</h2>
+
+<p>📍 Plant City, FL</p>
+<p>📞 813-370-5737</p>
+<p>✉️ J.Garcia@Outofboundsfl.com</p>
+<p>Hours: Monday-Sunday 6am-6pm</p>
+
+</div>
+
+<footer>
+
+<p>© 2026 Out of Bounds Logistics</p>
+
+</footer>
+
+</body>
+</html>
